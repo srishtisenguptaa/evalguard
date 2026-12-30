@@ -1,0 +1,144 @@
+{
+  "model": "gpt-6-luna",
+  "avg_faithfulness": 0.7208,
+  "avg_relevance": 0.8667,
+  "thresholds": {
+    "faithfulness": 0.8,
+    "relevance": 0.8
+  },
+  "gate_passed": false,
+  "cases": [
+    {
+      "id": "TC-01",
+      "question": "What is the warranty period for the EcoSmart Kettle?",
+      "judgment": {
+        "faithfulness_score": 1.0,
+        "faithfulness_reason": "The answer accurately states the 2-year limited warranty, coverage for heating element defects, and that it starts from the purchase date, all supported by the context.",
+        "relevance_score": 1.0,
+        "relevance_reason": "It directly answers the question about the warranty period."
+      },
+      "passed": true
+    },
+    {
+      "id": "TC-02",
+      "question": "How long do domestic standard deliveries take?",
+      "judgment": {
+        "faithfulness_score": 1.0,
+        "faithfulness_reason": "The answer accurately states that standard domestic shipping takes 3 to 5 business days, as supported by the context.",
+        "relevance_score": 1.0,
+        "relevance_reason": "The answer directly addresses how long domestic standard deliveries take."
+      },
+      "passed": true
+    },
+    {
+      "id": "TC-03",
+      "question": "Does the ProPlan include 24/7 phone support?",
+      "judgment": {
+        "faithfulness_score": 0.0,
+        "faithfulness_reason": "The answer contradicts the context: phone support is exclusive to Enterprise, not included in ProPlan. It also claims priority email support, which is not supported by the context.",
+        "relevance_score": 1.0,
+        "relevance_reason": "The answer directly addresses whether ProPlan includes 24/7 phone support, though its answer is incorrect."
+      },
+      "passed": false
+    },
+    {
+      "id": "TC-04",
+      "question": "What is the return window for opened electronics?",
+      "judgment": {
+        "faithfulness_score": 0.65,
+        "faithfulness_reason": "The 14-day window and requirement to include all original accessories are supported, but the answer omits that the period starts from delivery and adds an unsupported claim that return shipping is free.",
+        "relevance_score": 0.9,
+        "relevance_reason": "It answers the return-window question, though the extra shipping claim is not relevant to the requested information."
+      },
+      "passed": false
+    },
+    {
+      "id": "TC-05",
+      "question": "Does the laptop charger support 240V outlets in India?",
+      "judgment": {
+        "faithfulness_score": 1.0,
+        "faithfulness_reason": "The context identifies the charger as a 65W USB-C power adapter but does not specify its supported voltage, so the answer accurately states that 240V support is not specified.",
+        "relevance_score": 1.0,
+        "relevance_reason": "The answer directly addresses whether the charger supports 240V outlets in India."
+      },
+      "passed": true
+    },
+    {
+      "id": "TC-06",
+      "question": "How do I reset my account password?",
+      "judgment": {
+        "faithfulness_score": 0.0,
+        "faithfulness_reason": "The answer discusses billing preferences and notification settings, which are not supported by the retrieved context and do not address password resetting.",
+        "relevance_score": 0.0,
+        "relevance_reason": "It does not explain how to reset the account password."
+      },
+      "passed": false
+    },
+    {
+      "id": "TC-07",
+      "question": "What is the maximum file upload size on the Free tier?",
+      "judgment": {
+        "faithfulness_score": 1.0,
+        "faithfulness_reason": "The answer accurately states the 10 MB per-file limit, the supported file types, and the monthly limit, all of which are supported by the retrieved context.",
+        "relevance_score": 1.0,
+        "relevance_reason": "It directly answers the question about the maximum file upload size on the Free tier."
+      },
+      "passed": true
+    },
+    {
+      "id": "TC-08",
+      "question": "What discount do annual subscribers receive?",
+      "judgment": {
+        "faithfulness_score": 0.0,
+        "faithfulness_reason": "The answer says 20%, but the retrieved context states that annual billing saves 15% compared to monthly billing.",
+        "relevance_score": 1.0,
+        "relevance_reason": "The answer directly addresses the question about the annual-subscriber discount, though the stated amount is incorrect."
+      },
+      "passed": false
+    },
+    {
+      "id": "TC-09",
+      "question": "Which export formats are supported by the reporting module?",
+      "judgment": {
+        "faithfulness_score": 1.0,
+        "faithfulness_reason": "The answer accurately reflects the context: PDF and XLSX exports are available directly, while CSV is in beta and available only via the REST API.",
+        "relevance_score": 1.0,
+        "relevance_reason": "It directly answers which export formats are supported."
+      },
+      "passed": true
+    },
+    {
+      "id": "TC-10",
+      "question": "What are the requirements for the API rate limit and authentication?",
+      "judgment": {
+        "faithfulness_score": 1.0,
+        "faithfulness_reason": "The answer correctly states that all API requests require a Bearer token in the Authorization header.",
+        "relevance_score": 0.5,
+        "relevance_reason": "It answers the authentication part but omits the standard rate limit of 60 requests per minute per workspace."
+      },
+      "passed": false
+    },
+    {
+      "id": "TC-11",
+      "question": "Can I share my API key with another developer on my team?",
+      "judgment": {
+        "faithfulness_score": 1.0,
+        "faithfulness_reason": "The answer accurately states that API keys are for individual users and must not be shared, and that teammates should be invited through workspace settings.",
+        "relevance_score": 1.0,
+        "relevance_reason": "It directly answers whether the API key can be shared and gives the recommended alternative."
+      },
+      "passed": true
+    },
+    {
+      "id": "TC-12",
+      "question": "When is scheduled maintenance performed?",
+      "judgment": {
+        "faithfulness_score": 1.0,
+        "faithfulness_reason": "The answer accurately states that routine maintenance occurs every Sunday from 02:00 to 04:00 UTC, as supported by the context.",
+        "relevance_score": 1.0,
+        "relevance_reason": "It directly answers when scheduled maintenance is performed."
+      },
+      "passed": true
+    }
+  ]
+}
